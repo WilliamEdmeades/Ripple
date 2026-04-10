@@ -1,0 +1,26 @@
+{
+  "data" : {
+    "regionid" : 12,
+    "dnoregion" : "SSE South",
+    "shortname" : "South England",
+    "postcode" : "RG10",
+    "data" : [
+      {
+        "from" : "2026-04-09T18:00Z",
+        "to" : "2026-04-09T18:30Z",
+        "intensity" : {
+          "forecast" : 140,
+          "index" : "moderate"
+        }
+      },
+      {
+        "from" : "2026-04-09T18:30Z",
+        "to" : "2026-04-09T19:00Z",
+        "intensity" : {
+          "forecast" : 147,
+          "index" : "moderate"
+        }
+      }
+    ]
+  }
+}
